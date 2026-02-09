@@ -14,6 +14,6 @@ def multiply(a: float, b: float) -> float:
 
 
 def divide(a: float, b: float) -> float:
-    if b == 0:
-        raise ZeroDivisionError("division by zero")
+    if b == 0.0:
+        raise ValueError("division by zero")
     return a / b

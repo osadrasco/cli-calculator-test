@@ -1,21 +1,35 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cli-calculator"
+name = "cli-calculator-test"
 version = "0.1.0"
-description = "A small Python CLI calculator (add/subtract/multiply/divide)."
+description = "A small CLI calculator with add/subtract/multiply/divide operations."
 readme = "README.md"
 requires-python = ">=3.12"
-license = {text = "MIT"}
-authors = [{name = "osadrasco"}]
+authors = [{ name = "osadrasco" }]
+license = { text = "MIT" }
+keywords = ["cli", "calculator"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+]
+
 dependencies = []
 
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
 [project.scripts]
-cli-calculator = "cli_calculator.cli:main"
+cli-calculator-test = "cli_calculator_test.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
-addopts = "-q"
 testpaths = ["tests"]
-pythonpath = ["src"]

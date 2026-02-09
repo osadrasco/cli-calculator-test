@@ -2,24 +2,26 @@
 __pycache__/
 *.py[cod]
 *.pyd
-*.pyo
-*.egg-info/
-dist/
+*.so
+
+# Packaging
 build/
+dist/
+*.egg-info/
+.eggs/
 
 # Virtual environments
 .venv/
 venv/
 ENV/
 
-# Tools
+# Test / tooling
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
-htmlcov/
 
-# IDE
+# Editors
 .vscode/
 
 # OS
